@@ -74,6 +74,11 @@ a{text-decoration:none;color:inherit}
 }
 
 /* HERO */
+.hero-bg-img{position:absolute;inset:0;z-index:0}
+.hero-bg-img img{width:100%;height:100%;object-fit:cover;opacity:.2}
+.service-img{width:100%;height:160px;object-fit:cover;border-radius:var(--radius);margin-bottom:1rem}
+.galerie-item img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.avis-card .avis-img{width:42px;height:42px;border-radius:50%;object-fit:cover}
 .hero{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;background:var(--black);overflow:hidden}
 .hero::before{content:'';position:absolute;inset:0;background:linear-gradient(160deg,rgba(201,168,76,.08) 0%,transparent 40%,transparent 60%,rgba(201,168,76,.05) 100%)}
 .hero::after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 70% 30%,rgba(201,168,76,.06) 0%,transparent 60%)}
@@ -208,6 +213,7 @@ section{padding:6rem 1.5rem}
 
 <!-- HERO -->
 <section class="hero">
+  <div class="hero-bg-img"><img src="https://image.pollinations.ai/prompt/elegant%20luxury%20hair%20salon%20interior%2C%20golden%20lighting%2C%20mirrors%2C%20marble%20floor%2C%20high%20end%20Paris%2C%20interior%20design%20photography?width=1400&height=900&nologo=true" alt="Salon de coiffure élégant" loading="eager"></div>
   <div class="hero-deco"></div>
   <div class="hero-inner">
     <div class="hero-tag">Salon de coiffure — Paris 8ème</div>
@@ -235,26 +241,31 @@ section{padding:6rem 1.5rem}
     </div>
     <div class="services-grid">
       <div class="service-card fade-up">
+        <img class="service-img" src="https://image.pollinations.ai/prompt/hairdresser%20cutting%20woman%20hair%20in%20luxury%20salon%2C%20golden%20lighting%2C%20elegant%2C%20fashion%20photography?width=400&height=250&nologo=true" alt="Coupe et coiffage" loading="lazy">
         <span class="service-icon">✂️</span>
         <h3>Coupe & Coiffage</h3>
         <p>Coupe personnalisée, brushing, mise en forme. Un diagnostic capillaire précis pour un résultat qui vous ressemble.</p>
       </div>
       <div class="service-card fade-up">
+        <img class="service-img" src="https://image.pollinations.ai/prompt/beautiful%20woman%20getting%20hair%20coloring%20in%20salon%2C%20foils%20in%20hair%2C%20professional%20colorist%2C%20warm%20lighting?width=400&height=250&nologo=true" alt="Coloration" loading="lazy">
         <span class="service-icon">🎨</span>
         <h3>Coloration</h3>
         <p>Couleur sur-mesure, couverture de blancs, ton sur ton. Formules douces respectant la fibre capillaire.</p>
       </div>
       <div class="service-card fade-up">
+        <img class="service-img" src="https://image.pollinations.ai/prompt/woman%20with%20beautiful%20balayage%20highlights%2C%20sun%20kissed%20hair%2C%20flowing%2C%20fashion%20photography%2C%20studio?width=400&height=250&nologo=true" alt="Balayage et mèches" loading="lazy">
         <span class="service-icon">☀️</span>
         <h3>Balayage & Mèches</h3>
         <p>Balayage naturel, effet soleil, ombré hair. Des reflets lumineux pour un éclat incomparable.</p>
       </div>
       <div class="service-card fade-up">
+        <img class="service-img" src="https://image.pollinations.ai/prompt/woman%20with%20perfectly%20straight%20silky%20smooth%20hair%2C%20brazilian%20blowout%20result%2C%20shiny%2C%20beauty%20photography?width=400&height=250&nologo=true" alt="Lissage" loading="lazy">
         <span class="service-icon">✨</span>
         <h3>Lissage</h3>
         <p>Lissage brésilien, japonais ou tanin. Cheveux disciplinés et soyeux jusqu'à 4 mois, sans abîmer.</p>
       </div>
       <div class="service-card fade-up">
+        <img class="service-img" src="https://image.pollinations.ai/prompt/luxury%20hair%20treatment%20in%20salon%2C%20keratin%20deep%20conditioning%2C%20woman%20relaxing%2C%20spa%20ambiance?width=400&height=250&nologo=true" alt="Soins capillaires" loading="lazy">
         <span class="service-icon">💎</span>
         <h3>Soins Capillaires</h3>
         <p>Soins profonds, botox capillaire, kératine. Rituel de réparation et d'hydratation pour cheveux sublimes.</p>
@@ -308,10 +319,10 @@ section{padding:6rem 1.5rem}
       <p>Quelques-unes de nos réalisations. Chaque coiffure est une œuvre unique.</p>
     </div>
     <div class="galerie-grid">
-      <div class="galerie-item fade-up"><div class="placeholder"><span>✂️</span>Balayage californien</div></div>
-      <div class="galerie-item fade-up"><div class="placeholder"><span>🎨</span>Coloration cuivrée</div></div>
-      <div class="galerie-item fade-up"><div class="placeholder"><span>✨</span>Lissage brésilien</div></div>
-      <div class="galerie-item fade-up"><div class="placeholder"><span>💎</span>Coupe structurée</div></div>
+      <div class="galerie-item fade-up"><img src="https://image.pollinations.ai/prompt/beautiful%20woman%20with%20californian%20balayage%20blonde%20highlights%2C%20flowing%20hair%2C%20fashion%20editorial?width=500&height=625&nologo=true" alt="Balayage californien" loading="lazy"></div>
+      <div class="galerie-item fade-up"><img src="https://image.pollinations.ai/prompt/woman%20with%20stunning%20copper%20red%20hair%20coloring%2C%20glossy%2C%20beauty%20photography%2C%20studio%20lighting?width=500&height=625&nologo=true" alt="Coloration cuivrée" loading="lazy"></div>
+      <div class="galerie-item fade-up"><img src="https://image.pollinations.ai/prompt/woman%20with%20sleek%20brazilian%20blowout%20straight%20hair%2C%20mirror%20shine%2C%20beauty%20editorial?width=500&height=625&nologo=true" alt="Lissage brésilien" loading="lazy"></div>
+      <div class="galerie-item fade-up"><img src="https://image.pollinations.ai/prompt/woman%20with%20modern%20structured%20bob%20haircut%2C%20sharp%20lines%2C%20fashion%20photography%2C%20editorial?width=500&height=625&nologo=true" alt="Coupe structurée" loading="lazy"></div>
     </div>
   </div>
 </section>
@@ -329,7 +340,7 @@ section{padding:6rem 1.5rem}
         <div class="avis-stars">★★★★★</div>
         <p class="avis-text">« Un salon comme on en rêve. L'équipe a su écouter exactement ce que je voulais et le résultat est au-delà de mes espérances. Mon balayage est absolument sublime, naturel et lumineux. J'y retourne les yeux fermés ! »</p>
         <div class="avis-author">
-          <div class="avis-avatar">CL</div>
+          <img class="avis-img" src="https://image.pollinations.ai/prompt/portrait%20elegant%20french%20woman%2028%20years%20old%2C%20beautiful%20hair%2C%20headshot%2C%20soft%20lighting?width=100&height=100&nologo=true" alt="Charlotte Lefèvre">
           <div><div class="avis-name">Charlotte Lefèvre</div><div class="avis-date">Il y a 1 semaine — Google</div></div>
         </div>
       </div>
@@ -337,7 +348,7 @@ section{padding:6rem 1.5rem}
         <div class="avis-stars">★★★★★</div>
         <p class="avis-text">« Enfin un salon qui prend le temps ! Le diagnostic capillaire m'a bluffée. Après des années de colorations ratées ailleurs, j'ai enfin trouvé MA couleur. Le soin kératine en plus a transformé mes cheveux. Merci infiniment. »</p>
         <div class="avis-author">
-          <div class="avis-avatar">IB</div>
+          <img class="avis-img" src="https://image.pollinations.ai/prompt/portrait%20elegant%20french%20woman%2035%20years%20old%2C%20beautiful%20hair%2C%20headshot%2C%20warm%20lighting?width=100&height=100&nologo=true" alt="Inès Benali">
           <div><div class="avis-name">Inès Benali</div><div class="avis-date">Il y a 3 semaines — Google</div></div>
         </div>
       </div>
@@ -345,7 +356,7 @@ section{padding:6rem 1.5rem}
         <div class="avis-stars">★★★★★</div>
         <p class="avis-text">« J'ai fait un lissage brésilien et c'est une révolution. Mes cheveux sont doux, brillants et faciles à coiffer. L'ambiance du salon est chic sans être intimidante. On s'y sent accueillie comme une reine. »</p>
         <div class="avis-author">
-          <div class="avis-avatar">MR</div>
+          <img class="avis-img" src="https://image.pollinations.ai/prompt/portrait%20elegant%20french%20woman%2042%20years%20old%2C%20beautiful%20hair%2C%20headshot%2C%20natural%20light?width=100&height=100&nologo=true" alt="Marie Rousseau">
           <div><div class="avis-name">Marie Rousseau</div><div class="avis-date">Il y a 2 mois — Google</div></div>
         </div>
       </div>
